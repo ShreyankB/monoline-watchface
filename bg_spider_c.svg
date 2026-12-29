@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" viewBox="0 0 450 450">
+  <defs>
+    <linearGradient id="timeScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#000000" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#000000" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="statsScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#000000" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed square pure AMOLED black (no clipPath so edges never get white halo!) -->
+  <rect x="0" y="0" width="450" height="450" fill="#000000"/>
+
+  <!-- GIANT full-bleed angular spider watermark sketch -->
+  <g fill="none" stroke="#5A5A5A" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="225,82 260,124 225,166 190,124" stroke-width="2.2"/>
+    <polygon points="225,166 276,258 225,372 174,258" stroke-width="2.4"/>
+    <polygon points="225,194 248,258 225,330 202,258" stroke-width="1.2" stroke="#3B3B3B"/>
+    <line x1="225" y1="82" x2="225" y2="372" stroke-width="1.0" stroke="#323232"/>
+    <polyline points="196,118 118,64 42,8" stroke-width="2.5"/>
+    <polyline points="190,146 92,124 4,162" stroke-width="2.5"/>
+    <polyline points="186,192 84,232 6,322" stroke-width="2.5"/>
+    <polyline points="186,238 112,334 72,444" stroke-width="2.5"/>
+    <polyline points="254,118 332,64 408,8" stroke-width="2.5"/>
+    <polyline points="260,146 358,124 446,162" stroke-width="2.5"/>
+    <polyline points="264,192 366,232 444,322" stroke-width="2.5"/>
+    <polyline points="264,238 338,334 378,444" stroke-width="2.5"/>
+  </g>
+
+  <rect x="0" y="138" width="450" height="162" fill="url(#timeScrim)"/>
+  <rect x="40" y="308" width="370" height="66" fill="url(#statsScrim)"/>
+</svg>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450" clipShape="CIRCLE">
+    <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+    <Metadata key="PREVIEW_TIME" value="14:42:00" />
+
+    <Scene backgroundColor="#FF000000">
+
+        <!-- Giant full-bleed spider sketch watermark spanning edge-to-edge -->
+        <PartImage x="0" y="0" width="450" height="450" name="GiantSpiderWatermark" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="175" />
+            <Image resource="bg_spider_c" />
+        </PartImage>
+
+        <!-- Top Date: WED · 30 DEC -->
+        <PartText x="55" y="42" width="340" height="36" name="DayDate" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="200" />
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="22" weight="MEDIUM" color="#FFFFFFFF">
+                    <Upper>
+                        <Template>%s  ·  %s %s
+                            <Parameter expression="[DAY_OF_WEEK_S]" />
+                            <Parameter expression="[DAY_Z]" />
+                            <Parameter expression="[MONTH_S]" />
+                        </Template>
+                    </Upper>
+                </Font>
+            </Text>
+        </PartText>
+
+        <!-- HUGE 24-hour HH:MM floating across full width -->
+        <DigitalClock x="8" y="142" width="434" height="156" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="212" />
+            <TimeText x="0" y="0" width="434" height="156" format="hh:mm" hourFormat="24" align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="136" weight="NORMAL" color="#FFFFFFFF" />
+            </TimeText>
+        </DigitalClock>
+
+        <!-- Vertical separator tick between Steps & Heart Rate -->
+        <PartDraw x="0" y="0" width="450" height="450" name="StatsDivider" alpha="200">
+            <Variant mode="AMBIENT" target="alpha" value="150" />
+            <Line startX="225" startY="318" endX="225" endY="356">
+                <Stroke color="#FF7A7A7A" thickness="1.2" />
+            </Line>
+        </PartDraw>
+
+        <!-- Bottom Left: Steps Count -->
+        <PartText x="55" y="312" width="162" height="34" name="StepCount" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="200" />
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="28" weight="MEDIUM" color="#FFFFFFFF">
+                    <Template>%d
+                        <Parameter expression="[STEP_COUNT]" />
+                    </Template>
+                </Font>
+            </Text>
+        </PartText>
+        <PartText x="55" y="344" width="162" height="18" name="StepsLabel" alpha="185">
+            <Variant mode="AMBIENT" target="alpha" value="145" />
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="11" weight="SEMI_BOLD" color="#FFFFFFFF">
+                    <Template>STEPS</Template>
+                </Font>
+            </Text>
+        </PartText>
+
+        <!-- Bottom Right: Heart Rate (integer BPM) -->
+        <PartText x="233" y="312" width="162" height="34" name="HeartRateValue" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="200" />
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="28" weight="MEDIUM" color="#FFFFFFFF">
+                    <Template>%d
+                        <Parameter expression="round([HEART_RATE])" />
+                    </Template>
+                </Font>
+            </Text>
+        </PartText>
+        <PartText x="233" y="344" width="162" height="18" name="HeartRateLabel" alpha="185">
+            <Variant mode="AMBIENT" target="alpha" value="145" />
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="11" weight="SEMI_BOLD" color="#FFFFFFFF">
+                    <Template>BPM</Template>
+                </Font>
+            </Text>
+        </PartText>
+
+        <!-- Clean hairline step progress bar spanning bottom -->
+        <PartDraw x="0" y="0" width="450" height="450" name="StepProgressBar" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="180" />
+            <Line startX="115" startY="378" endX="335" endY="378">
+                <Stroke color="#FF3F3F3F" thickness="1.6" cap="ROUND" />
+            </Line>
+            <Line startX="115" startY="378" endX="115" endY="378">
+                <Transform target="endX" value="115 + clamp([STEP_PERCENT], 0, 100) * 2.2" />
+                <Stroke color="#FFFFFFFF" thickness="2.8" cap="ROUND" />
+            </Line>
+        </PartDraw>
+
+    </Scene>
+</WatchFace>

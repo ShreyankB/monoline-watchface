@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" viewBox="0 0 450 450">
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="225" cy="225" r="225"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circleClip)">
+    <!-- Pure AMOLED black background -->
+    <rect x="0" y="0" width="450" height="450" fill="#000000"/>
+
+    <!-- Subtle outer architectural spiderweb sketch (edge-only so center stays crisp black) -->
+    <g fill="none" stroke="#454545" stroke-width="0.9">
+      <!-- Web radial threads (outer perimeter only: r=156 to r=213) -->
+      <line x1="303" y1="90" x2="331.5" y2="40.5"/>
+      <line x1="360" y1="147" x2="409.5" y2="118.5"/>
+      <line x1="360" y1="303" x2="409.5" y2="331.5"/>
+      <line x1="303" y1="360" x2="331.5" y2="409.5"/>
+      <line x1="147" y1="360" x2="118.5" y2="409.5"/>
+      <line x1="90" y1="303" x2="40.5" y2="331.5"/>
+      <line x1="90" y1="147" x2="40.5" y2="118.5"/>
+      <line x1="147" y1="90" x2="118.5" y2="40.5"/>
+
+      <!-- Delicate scalloped cobweb arcs along top-left & top-right -->
+      <path d="M 40.5 118.5 Q 84 96 118.5 40.5"/>
+      <path d="M 65 133 Q 100 112 133 65"/>
+      <path d="M 331.5 40.5 Q 366 96 409.5 118.5"/>
+      <path d="M 317 65 Q 350 112 385 133"/>
+
+      <!-- Delicate scalloped cobweb arcs along bottom-left & bottom-right -->
+      <path d="M 40.5 331.5 Q 84 354 118.5 409.5"/>
+      <path d="M 65 317 Q 100 338 133 385"/>
+      <path d="M 331.5 409.5 Q 366 354 409.5 331.5"/>
+      <path d="M 317 385 Q 350 338 385 317"/>
+    </g>
+
+    <!-- Ultra-subtle inner web corner accents framing the spider emblem -->
+    <g fill="none" stroke="#303030" stroke-width="0.8">
+      <path d="M 118.5 40.5 Q 172 62 225 40"/>
+      <path d="M 225 40 Q 278 62 331.5 40.5"/>
+      <path d="M 118.5 409.5 Q 172 388 225 410"/>
+      <path d="M 225 410 Q 278 388 331.5 409.5"/>
+    </g>
+
+    <!-- Minimalist hairline spider sketch emblem (centered at x=225, y=64) -->
+    <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Vertical silk thread dropping from 12 o'clock tick -->
+      <line x1="225" y1="30" x2="225" y2="48" stroke-width="0.9" stroke="#9A9A9A"/>
+
+      <!-- Crisp horizontal flanking hairline dashes -->
+      <line x1="154" y1="66" x2="180" y2="66" stroke-width="0.9" stroke="#7A7A7A"/>
+      <line x1="270" y1="66" x2="296" y2="66" stroke-width="0.9" stroke="#7A7A7A"/>
+
+      <!-- Geometric angular head/thorax & tapered abdomen (sketch outline only) -->
+      <polygon points="225,48 231,55 225,62 219,55" stroke-width="1.3"/>
+      <polygon points="225,62 232,71 225,86 218,71" stroke-width="1.4"/>
+      <!-- Inner diamond sketch facet inside abdomen -->
+      <line x1="225" y1="65" x2="225" y2="81" stroke-width="0.8" stroke="#BBBBBB"/>
+
+      <!-- 4 crisp angular legs (LEFT) -->
+      <polyline points="220,54 206,47 195,38" stroke-width="1.25"/>
+      <polyline points="219,59 201,56 187,62" stroke-width="1.25"/>
+      <polyline points="219,65 201,71 190,82" stroke-width="1.25"/>
+      <polyline points="220,71 206,81 201,92" stroke-width="1.25"/>
+
+      <!-- 4 crisp angular legs (RIGHT) -->
+      <polyline points="230,54 244,47 255,38" stroke-width="1.25"/>
+      <polyline points="231,59 249,56 263,62" stroke-width="1.25"/>
+      <polyline points="231,65 249,71 260,82" stroke-width="1.25"/>
+      <polyline points="230,71 244,81 249,92" stroke-width="1.25"/>
+    </g>
+
+    <!-- Minimalist ECG heartbeat waveform under Heart Rate column (x=246..350, y=368) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Baseline faint track -->
+      <line x1="246" y1="368" x2="350" y2="368" stroke="#4A4A4A" stroke-width="1.0"/>
+      <!-- Start & end bracket ticks -->
+      <line x1="246" y1="363" x2="246" y2="373" stroke="#FFFFFF" stroke-width="1.0"/>
+      <line x1="350" y1="363" x2="350" y2="373" stroke="#FFFFFF" stroke-width="1.0"/>
+      <!-- Crisp white ECG pulse sketch -->
+      <polyline points="256,368 278,368 284,361 289,375 296,356 303,378 309,363 314,368 340,368" stroke="#FFFFFF" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>

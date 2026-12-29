@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">
+  <defs>
+    <clipPath id="watchCircleLocal">
+      <circle cx="225" cy="225" r="225"/>
+    </clipPath>
+    <g id="faceContent">
+      <rect x="0" y="0" width="450" height="450" fill="#000000"/>
+      <g fill="none" stroke="#454545" stroke-width="0.9">
+        <line x1="303" y1="90" x2="331.5" y2="40.5"/>
+        <line x1="360" y1="147" x2="409.5" y2="118.5"/>
+        <line x1="360" y1="303" x2="409.5" y2="331.5"/>
+        <line x1="303" y1="360" x2="331.5" y2="409.5"/>
+        <line x1="147" y1="360" x2="118.5" y2="409.5"/>
+        <line x1="90" y1="303" x2="40.5" y2="331.5"/>
+        <line x1="90" y1="147" x2="40.5" y2="118.5"/>
+        <line x1="147" y1="90" x2="118.5" y2="40.5"/>
+        <path d="M 40.5 118.5 Q 84 96 118.5 40.5"/>
+        <path d="M 65 133 Q 100 112 133 65"/>
+        <path d="M 331.5 40.5 Q 366 96 409.5 118.5"/>
+        <path d="M 317 65 Q 350 112 385 133"/>
+        <path d="M 40.5 331.5 Q 84 354 118.5 409.5"/>
+        <path d="M 65 317 Q 100 338 133 385"/>
+        <path d="M 331.5 409.5 Q 366 354 409.5 331.5"/>
+        <path d="M 317 385 Q 350 338 385 317"/>
+      </g>
+      <g fill="none" stroke="#303030" stroke-width="0.8">
+        <path d="M 118.5 40.5 Q 172 62 225 40"/>
+        <path d="M 225 40 Q 278 62 331.5 40.5"/>
+        <path d="M 118.5 409.5 Q 172 388 225 410"/>
+        <path d="M 225 410 Q 278 388 331.5 409.5"/>
+      </g>
+      <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="225" y1="30" x2="225" y2="48" stroke-width="0.9" stroke="#9A9A9A"/>
+        <line x1="154" y1="66" x2="180" y2="66" stroke-width="0.9" stroke="#7A7A7A"/>
+        <line x1="270" y1="66" x2="296" y2="66" stroke-width="0.9" stroke="#7A7A7A"/>
+        <polygon points="225,48 231,55 225,62 219,55" stroke-width="1.3"/>
+        <polygon points="225,62 232,71 225,86 218,71" stroke-width="1.4"/>
+        <line x1="225" y1="65" x2="225" y2="81" stroke-width="0.8" stroke="#BBBBBB"/>
+        <polyline points="220,54 206,47 195,38" stroke-width="1.25"/>
+        <polyline points="219,59 201,56 187,62" stroke-width="1.25"/>
+        <polyline points="219,65 201,71 190,82" stroke-width="1.25"/>
+        <polyline points="220,71 206,81 201,92" stroke-width="1.25"/>
+        <polyline points="230,54 244,47 255,38" stroke-width="1.25"/>
+        <polyline points="231,59 249,56 263,62" stroke-width="1.25"/>
+        <polyline points="231,65 249,71 260,82" stroke-width="1.25"/>
+        <polyline points="230,71 244,81 249,92" stroke-width="1.25"/>
+      </g>
+      <circle cx="225" cy="225" r="213" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      <line x1="225" y1="12" x2="225" y2="30" stroke="#FFFFFF" stroke-width="2"/>
+      <line x1="438" y1="225" x2="420" y2="225" stroke="#FFFFFF" stroke-width="2"/>
+      <line x1="225" y1="438" x2="225" y2="420" stroke="#FFFFFF" stroke-width="2"/>
+      <line x1="12" y1="225" x2="30" y2="225" stroke="#FFFFFF" stroke-width="2"/>
+      <line x1="331.5" y1="40.5" x2="326.5" y2="49.2" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="409.5" y1="118.5" x2="400.8" y2="123.5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="409.5" y1="331.5" x2="400.8" y2="326.5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="331.5" y1="409.5" x2="326.5" y2="400.8" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="118.5" y1="409.5" x2="123.5" y2="400.8" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="40.5" y1="331.5" x2="49.2" y2="326.5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="40.5" y1="118.5" x2="49.2" y2="123.5" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="118.5" y1="40.5" x2="123.5" y2="49.2" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="80" y1="140" x2="370" y2="140" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="80" y1="290" x2="370" y2="290" stroke="#FFFFFF" stroke-width="1.2"/>
+      <line x1="80" y1="135" x2="80" y2="145" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="370" y1="135" x2="370" y2="145" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="80" y1="285" x2="80" y2="295" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="370" y1="285" x2="370" y2="295" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="225" y1="308" x2="225" y2="374" stroke="#7A7A7A" stroke-width="1"/>
+      <text x="225" y="122" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="300" letter-spacing="2.2">WED  |  30 DEC</text>
+      <text x="225" y="251" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="200" letter-spacing="2">14:42</text>
+      <text x="152" y="332" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="300" letter-spacing="1.2">6420</text>
+      <text x="152" y="352" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="300" letter-spacing="2.8">STEPS</text>
+      <line x1="100" y1="368" x2="204" y2="368" stroke="#4A4A4A" stroke-width="1.2"/>
+      <line x1="100" y1="363" x2="100" y2="373" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="204" y1="363" x2="204" y2="373" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="100" y1="368" x2="167" y2="368" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="298" y="332" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="300" letter-spacing="1.2">72</text>
+      <text x="298" y="352" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="300" letter-spacing="2.8">BPM</text>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="246" y1="368" x2="350" y2="368" stroke="#4A4A4A" stroke-width="1.0"/>
+        <line x1="246" y1="363" x2="246" y2="373" stroke="#FFFFFF" stroke-width="1"/>
+        <line x1="350" y1="363" x2="350" y2="373" stroke="#FFFFFF" stroke-width="1"/>
+        <polyline points="256,368 278,368 284,361 289,375 296,356 303,378 309,363 314,368 340,368" stroke="#FFFFFF" stroke-width="1.6"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="960" fill="#121212"/>
+  <text x="480" y="138" text-anchor="middle" fill="#EAEAEA" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="300" letter-spacing="5">MONOLINE SPIDER</text>
+  <text x="480" y="172" text-anchor="middle" fill="#787878" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="3">GALAXY WATCH 8  ·  24H  ·  STEPS  ·  HEART RATE</text>
+
+  <circle cx="245" cy="480" r="229" fill="#000000" stroke="#2F2F2F" stroke-width="2"/>
+  <circle cx="715" cy="480" r="229" fill="#000000" stroke="#2F2F2F" stroke-width="2"/>
+
+  <!-- LEFT: ACTIVE -->
+  <g transform="translate(20,255)">
+    <g clip-path="url(#watchCircleLocal)">
+      <use href="#faceContent"/>
+    </g>
+  </g>
+
+  <!-- RIGHT: ALWAYS-ON DISPLAY -->
+  <g transform="translate(490,255)">
+    <g clip-path="url(#watchCircleLocal)">
+      <g opacity="0.74">
+        <use href="#faceContent"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="245" y="762" text-anchor="middle" fill="#D8D8D8" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="3">ACTIVE</text>
+  <text x="715" y="762" text-anchor="middle" fill="#8C8C8C" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="3">ALWAYS-ON DISPLAY</text>
+</svg>

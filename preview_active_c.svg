@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" viewBox="0 0 450 450">
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="225" cy="225" r="225"/>
+    </clipPath>
+    <linearGradient id="timeScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#000000" stop-opacity="0.72"/>
+      <stop offset="80%" stop-color="#000000" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="statsScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#000000" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#circleClip)">
+    <rect x="0" y="0" width="450" height="450" fill="#000000"/>
+    <g fill="none" stroke="#5A5A5A" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="225,82 260,124 225,166 190,124" stroke-width="2.2"/>
+      <polygon points="225,166 276,258 225,372 174,258" stroke-width="2.4"/>
+      <polygon points="225,194 248,258 225,330 202,258" stroke-width="1.2" stroke="#3B3B3B"/>
+      <line x1="225" y1="82" x2="225" y2="372" stroke-width="1.0" stroke="#323232"/>
+      <polyline points="196,118 118,64 42,8" stroke-width="2.5"/>
+      <polyline points="190,146 92,124 4,162" stroke-width="2.5"/>
+      <polyline points="186,192 84,232 6,322" stroke-width="2.5"/>
+      <polyline points="186,238 112,334 72,444" stroke-width="2.5"/>
+      <polyline points="254,118 332,64 408,8" stroke-width="2.5"/>
+      <polyline points="260,146 358,124 446,162" stroke-width="2.5"/>
+      <polyline points="264,192 366,232 444,322" stroke-width="2.5"/>
+      <polyline points="264,238 338,334 378,444" stroke-width="2.5"/>
+    </g>
+    <rect x="0" y="138" width="450" height="162" fill="url(#timeScrim)"/>
+    <rect x="40" y="308" width="370" height="66" fill="url(#statsScrim)"/>
+
+    <text x="225" y="68" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="3">WED · 30 DEC</text>
+    <text x="225" y="264" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="136" font-weight="300" letter-spacing="-3">14:42</text>
+    <line x1="225" y1="318" x2="225" y2="356" stroke="#7A7A7A" stroke-width="1.2"/>
+    <text x="136" y="338" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="300">6420</text>
+    <text x="136" y="358" text-anchor="middle" fill="#B5B5B5" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" letter-spacing="2.5">STEPS</text>
+    <text x="314" y="338" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="300">72</text>
+    <text x="314" y="358" text-anchor="middle" fill="#B5B5B5" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" letter-spacing="2.5">BPM</text>
+    <line x1="115" y1="378" x2="335" y2="378" stroke="#3F3F3F" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="115" y1="378" x2="256" y2="378" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+</svg>
